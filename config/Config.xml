@@ -1,0 +1,27 @@
+<configuration>
+    <!-- Dev paths -->
+    <add key="DEV_disporeseau_LogFilePath" value="P:\GIT\operations\Py_ImportAPI_disporeseau\Log\disporeseau.log" />
+    <add key="DEV_WorkingPath" value="P:\GIT\Py_ImportAPI_disporeseau" />
+    <add key="DEV_EnvPath" value="P:\Env" />
+
+    <!-- Prod paths -->
+    <add key="disporeseau_LogFilePath" value="E:\disporeseau\Logs\disporeseau.log" />
+    <add key="WorkingPath" value="E:\disporeseau" />
+    <add key="EnvPath" value="E:\Env" />
+
+    <!-- Dev : PRM unique utilisé en mode dev (ENVIRONMENT=dev) -->
+    <add key="DEV_PRM" value="50033967915451" />
+
+    <!-- Délai minimum entre deux appels API (secondes) -->
+    <add key="API_RateLimit_seconds" value="2" />
+
+    <!-- API DISPO Réseau (Enedis) -->
+    <add key="API_Enedis_DispoReseau__ConfigFile" value="API_Enedis_DispoReseau_password.json" />
+
+    <!-- SMTP Configuration -->
+    <add key="SmtpConfigFile" value="SMTP_automate.json" />
+    <add key="SmtpFromEmail" value="automates@groupenass.com" />
+    <add key="SmtpFromLabel" value="[DISPO Réseau] " />
+    <add key="SmtpToEmail" value="automates@groupenass.com" />
+    <add key="SmtpToEmail_OnError" value="eric.laporte@jpee.fr" />
+</configuration>

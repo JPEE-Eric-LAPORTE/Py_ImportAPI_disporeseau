@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pandoc \"C:\\\\Users\\\\e.laporte\\\\Downloads\\\\GuideImplementationfluxMTOMv3 1\\(1\\).docx\" -o /tmp/guide_output.md)",
+      "Read(//tmp/**)",
+      "Bash(ls -la \"\\\\\\\\172.16.14.201\\\\personnel\\\\e.laporte\\\\GIT\\\\Py_ImportAPI_disporeseau\")",
+      "Bash(find \"\\\\\\\\172.16.14.201\\\\personnel\\\\e.laporte\\\\GIT\\\\Py_ImportAPI_disporeseau\\\\src\" -type f -name \"*.py\")",
+      "Bash(ls -la \"\\\\\\\\172.16.14.201\\\\personnel\\\\e.laporte\\\\GIT\\\\Py_ImportAPI_disporeseau\\\\config\")",
+      "Bash(ls -la \"\\\\\\\\172.16.14.201\\\\personnel\\\\e.laporte\\\\GIT\")",
+      "Bash(find \"\\\\\\\\172.16.14.201\\\\personnel\\\\e.laporte\\\\GIT\\\\Py_Import_Loss_Analysis\" -type f -name \"*.py\")",
+      "Bash(find \"\\\\\\\\172.16.14.201\\\\personnel\\\\e.laporte\\\\GIT\\\\Py_Import_Loss_Analysis\" -name \"Config.xml\")"
+    ]
+  }
+}
